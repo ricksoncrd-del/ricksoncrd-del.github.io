@@ -1,6 +1,6 @@
 {
   "name": "Harvester Mission Fellowship – Bible App",
-  "short_name": "HMF Bible",
+  "short_name": "HMFC Bible",
   "description": "Complete Bible app with reading plan, notes, themes, and offline support",
   "start_url": "./index.html",
   "scope": "./",
