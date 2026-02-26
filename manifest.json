@@ -16,7 +16,7 @@
       "purpose": "any"
     },
     {
-      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%230e1117' width='512' height='512'/><text x='50%' y='50%' font-family='Georgia' font-size='250' font-weight='bold' fill='%23c9a84c' text-anchor='middle' dominant-baseline='middle'>📖</text></svg>",
+      "src": "./icon.png",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any"
